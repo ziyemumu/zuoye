@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.edge-profile*/
+.dsh-office-*/
+data/
+docs/
+screenshots/smoke.png
